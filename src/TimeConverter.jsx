@@ -113,7 +113,7 @@ function TimeConverter()
                     >
                     <option value="hour">hour</option>
                     <option value="minute">minute</option>
-                    <option value="secound">second</option>
+                    <option value="second">second</option>
                     </select>
                     <label> Target </label>
                     <select
@@ -121,7 +121,7 @@ function TimeConverter()
                     >
                     <option value="hour">hour</option>
                     <option value="minute">minute</option>
-                    <option value="secound">second</option>
+                    <option value="second">second</option>
                     </select>                   
                     <input type="submit"
                            value="Convert"
